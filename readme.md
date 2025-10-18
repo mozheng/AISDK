@@ -1,10 +1,15 @@
-扩散生图工具整理
+# AI扩散生图基础工具整理
 
 本工具集没有总结可用pip命令安装的工具，如：
 1. 关于通用的扩散模型工具，可以使用 Ultralytics 的 Ultralytics 库。
 https://github.com/ultralytics/ultralytics
 2. 关于ControlNet的工具，可以使用 ControlNet-aux。
 https://github.com/huggingface/controlnet_aux/tree/master
+
+## 模型下载
+通过百度网盘分享的文件：checkpoints
+链接: https://pan.baidu.com/s/1u3mef1ugltYZWy7zSA3rMA?pwd=pea4 提取码: pea4 
+
 
 ## 工具列表
 ### 人脸相关工具：fashfusion
