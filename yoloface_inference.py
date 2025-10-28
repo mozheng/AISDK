@@ -1,5 +1,5 @@
 import cv2
-from tools.yoloface import YOLOFace
+from tools.yoloface_det import YOLOFace
 from tools.utils.io import plot_boxes_to_image_PIL
 
 

@@ -1,6 +1,6 @@
 import cv2
 import numpy as np
-from tools.sam2image import SAM2ImagePredictor
+from tools.sam2image_seg import SAM2ImagePredictor
 from tools.utils.io import load_image_in_PIL
 
 if __name__ == "__main__":

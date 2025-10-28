@@ -1,6 +1,6 @@
 # 现在，比grounddino效果更好的模型也有。比如florence2，请酌情选择
 
-from tools.groundingdino import GroundingDINOImagePredictor
+from tools.groundingdino_det import GroundingDINOImagePredictor
 from tools.utils.io import load_image_in_PIL, plot_boxes_to_image_PIL
 
 
